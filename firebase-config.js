@@ -1,7 +1,6 @@
-// Firebase Console > Project settings > Your apps (Web) থেকে পাওয়া মানগুলো এখানে বসান
 window.FB_CONFIG = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT.firebaseapp.com",
-  projectId: "YOUR_PROJECT_ID",
-  appId: "YOUR_APP_ID"
+  apiKey: "AIzaSyDE6TOjUvmKmBSuYxrBqFk2Vbnyqzvp9tc",
+  authDomain: "imam-studio.firebaseapp.com",
+  projectId: "imam-studio",
+  appId: "1:794976948362:web:1bdc054072e27a881f9d73"
 };
